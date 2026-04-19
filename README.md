@@ -33,10 +33,10 @@ I am actively building diverse mobile applications, including a **Service Market
 ### 👋 Let's Connect:
 
 <p align="left">
-  <a href="اhttps://www.linkedin.com/in/shrouq-abdelaziz" target="_blank">
+  <a href="https://www.linkedin.com/in/shrouq-abdelaziz" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:shroukabdelaziz735@gmail.com" target="_blank">
+  <a href="Contact me:shroukabdelaziz735@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>

@@ -1,16 +1,42 @@
-## Hi there 👋
+## Hi there! I'm shrouq 👋
 
-<!--
-**shrouq-Dev/shrouq-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-Here are some ideas to get you started:
+### 🎓 Commerce & Business Information Systems Graduate | 💻 Flutter Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a passionate **Mobile Application Developer** focused on creating cross-platform solutions using **Flutter**. My background in Commerce and Information Systems gives me a unique advantage in understanding business logic, user requirements, and system design, which I apply to write effective and structured code.
+
+I enjoy taking real-world problems and turning them into functional, user-friendly mobile applications.
+
+---
+
+### ⭐ What I Do:
+
+- 📱 Develop responsive and performant mobile apps for Android & iOS.
+- 🛠️ Build scalable solutions with clean and maintainable code.
+- 🔄 Integrate backend services and APIs (especially with Firebase).
+- 📊 Combine business insights with technical skills to deliver practical solutions.
+
+---
+
+### 🚀 Currently Working On:
+
+I am actively building diverse mobile applications, including a **Service Marketplace Platform** that connects technicians with customers. I focus on implementing feature-rich user experiences and managing efficient system architecture.
+
+---
+
+### 👋 Let's Connect:
+
+<p align="left">
+  <a href="www.linkedin.com/in/shrouq-abdelaziz" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shroukabdelaziz735@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
